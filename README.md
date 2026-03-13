@@ -100,3 +100,19 @@ Use input cells instead.
 ### Use clear sheet naming
 
 Example:
+Inputs_Assumptions
+Calc_Revenue
+Output_Summary
+
+## Why structure matters
+
+Poorly structured spreadsheet models often lead to:
+
+• hidden logic errors  
+• difficult handovers between team members  
+• slow updates and maintenance  
+• reduced confidence in results
+
+Clear structure improves reliability and trust in the model.
+
+---
